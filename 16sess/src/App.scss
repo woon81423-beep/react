@@ -1,0 +1,30 @@
+* {
+  margin: 0;
+  padding: 0;
+}
+
+ul {
+  list-style: none;
+}
+:root {
+  --bg: orange;
+  --allbg: lightblue;
+  --color: #fff;
+}
+body {
+  background-color: var(--allbg);
+}
+section {
+  background-color: var(--bg);
+  color: var(--color);
+  padding: 20px;
+
+  ul {
+    text-align: center;
+    li {
+      &:hover {
+        color: red;
+      }
+    }
+  }
+}
