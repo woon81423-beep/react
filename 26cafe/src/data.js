@@ -30,6 +30,7 @@ const data = [
     category: "디저트",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/[9300000004969]_20261106134711628.jpg",
   },
+
 ];
 
 export default data;
