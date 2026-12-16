@@ -3,6 +3,7 @@ import { Routes, Route, Link, useNavigate } from "react-router-dom";
 import All from "./com/All";
 import Coffee from "./com/Coffee";
 import Desert from "./com/Desert";
+import Banner from "./com/Banner";
 
 import "./App.css";
 //폰트어썸
@@ -150,6 +151,7 @@ function App() {
         <Route path="/desert" element={<All stu={stu} />} />
       </Routes>
 
+      <Banner />
       <Swiper
         modules={[Virtual, Navigation, Pagination]}
         onSwiper={setSwiperRef}
