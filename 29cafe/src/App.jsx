@@ -61,7 +61,7 @@ function App() {
       <ul className="logo">
         <li>
           <Link
-            to="/all"
+            to="/"
             onClick={() => {
               setList("전체");
               setSearch("");
@@ -146,7 +146,6 @@ function App() {
 
       <Routes>
         <Route path="/" element={<All stu={stu} />} />
-        <Route path="/all" element={<All stu={stu} />} />
         <Route path="/coffee" element={<All stu={stu} />} />
         <Route path="/desert" element={<All stu={stu} />} />
       </Routes>
