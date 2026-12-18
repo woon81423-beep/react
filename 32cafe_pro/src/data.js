@@ -5,7 +5,8 @@ const data = [
     price: 3500,
     category: "커피",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2024/09/[9200000005514]_20240919154516963.jpg",
-    desc:"진한 에스프레소에 뜨거운 물을 더한 깊이와 풍미가 살아있는 커피", food:"햄루꼴라 샌드위치"
+    desc: "진한 에스프레소에 뜨거운 물을 더한 깊이와 풍미가 살아있는 커피",
+    food: "햄루꼴라 샌드위치",
   },
 
   {
@@ -14,7 +15,8 @@ const data = [
     price: 5500,
     category: "커피",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2025/10/[9200000006343]_20251029141705796.jpg",
-    desc:"풍부하고 진한 에스프레소가 신선한 스팀 밀크를 만나 부드러워진 커피 위에 우유 거품을 살짝 얹은 커피", food:"부드러운 생크림 카스텔라"
+    desc: "풍부하고 진한 에스프레소가 신선한 스팀 밀크를 만나 부드러워진 커피 위에 우유 거품을 살짝 얹은 커피",
+    food: "부드러운 생크림 카스텔라",
   },
   {
     id: 3,
@@ -22,7 +24,8 @@ const data = [
     price: 5500,
     category: "커피",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2024/05/[9200000005284]_20240509131037473.jpg",
-    desc:"고소하고 쌉싸름한 맛의 콩고물과 쫀득한 식감의 인절미 젤리를 달콤한 크림이 얹어진 커피와 함께 즐길 수 있는 라떼", food:"부드러운 생크림 카스텔라"
+    desc: "고소하고 쌉싸름한 맛의 콩고물과 쫀득한 식감의 인절미 젤리를 달콤한 크림이 얹어진 커피와 함께 즐길 수 있는 라떼",
+    food: "부드러운 생크림 카스텔라",
   },
   {
     id: 4,
@@ -30,7 +33,8 @@ const data = [
     price: 5500,
     category: "커피",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2024/03/[9200000005178]_20240326103727954.jpg",
-    desc:"부드러운 리스트레토 샷과 완벽한 양의 스팀밀크를 더해, 카페 라떼보다 커피의 맛을 진하게 즐길 수 있는 에스프레소 음료입니다.", food:"부드러운 생크림 카스텔라"
+    desc: "부드러운 리스트레토 샷과 완벽한 양의 스팀밀크를 더해, 카페 라떼보다 커피의 맛을 진하게 즐길 수 있는 에스프레소 음료입니다.",
+    food: "부드러운 생크림 카스텔라",
   },
   {
     id: 5,
@@ -38,7 +42,8 @@ const data = [
     price: 5500,
     category: "블렌디드",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2025/06/[167004]_20250626095805631.jpg",
-    desc:"망고 패션 프루트 주스와 블랙 티가 깔끔하게 어우러진 과일 블렌디드", food:"부드러운 생크림 카스텔라"
+    desc: "망고 패션 프루트 주스와 블랙 티가 깔끔하게 어우러진 과일 블렌디드",
+    food: "부드러운 생크림 카스텔라",
   },
   {
     id: 6,
@@ -46,7 +51,7 @@ const data = [
     price: 5500,
     category: "블렌디드",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2025/10/[9200000006577]_20251013103946829.jpg",
-    desc:"쏟아지는 폭포를 표현한 말차와 상큼한 유자 캐모마일 티가 만나 시원한 평화를 선사하는 송당만의 과일 티 블렌디드 음료"
+    desc: "쏟아지는 폭포를 표현한 말차와 상큼한 유자 캐모마일 티가 만나 시원한 평화를 선사하는 송당만의 과일 티 블렌디드 음료",
   },
   {
     id: 7,
@@ -54,7 +59,8 @@ const data = [
     price: 5500,
     category: "블렌디드",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2026/07/[9200000006963]_20260714082040038.jpg",
-    desc:"고농축 유산균의 부드러운 요거트와 달콤한 블루베리가 부드럽게 어우러진 시원한 과일 요거트 블렌디드.", food:"부드러운 생크림 카스텔라"
+    desc: "고농축 유산균의 부드러운 요거트와 달콤한 블루베리가 부드럽게 어우러진 시원한 과일 요거트 블렌디드.",
+    food: "부드러운 생크림 카스텔라",
   },
   {
     id: 8,
@@ -62,7 +68,8 @@ const data = [
     price: 5500,
     category: "블렌디드",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2025/09/[9200000006466]_20250904105106359.jpg",
-    desc:"제로 시럽을 활용해 칼로리 부담을 낮추고, 달콤한 자몽 허니에 레몬을 더해 가볍고 상큼하게 즐길 수 있는 과일 블렌디드 음료", food:"부드러운 생크림 카스텔라"
+    desc: "제로 시럽을 활용해 칼로리 부담을 낮추고, 달콤한 자몽 허니에 레몬을 더해 가볍고 상큼하게 즐길 수 있는 과일 블렌디드 음료",
+    food: "부드러운 생크림 카스텔라",
   },
   {
     id: 9,
@@ -70,7 +77,8 @@ const data = [
     price: 5500,
     category: "블렌디드",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2025/06/[169001]_20250626100122329.jpg",
-    desc:"부드러운 리스트레토 샷과 완벽한 양의 스팀밀크를 더해, 카페 라떼보다 커피의 맛을 진하게 즐길 수 있는 에스프레소 음료입니다.", food:"부드러운 생크림 카스텔라"
+    desc: "부드러운 리스트레토 샷과 완벽한 양의 스팀밀크를 더해, 카페 라떼보다 커피의 맛을 진하게 즐길 수 있는 에스프레소 음료입니다.",
+    food: "부드러운 생크림 카스텔라",
   },
   {
     id: 10,
@@ -78,7 +86,8 @@ const data = [
     price: 5500,
     category: "커피",
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2024/03/[9200000005178]_20240326103727954.jpg",
-    desc:"제주의 고소함을 담은 시그니처 피넛 아인슈페너", food:"부드러운 생크림 카스텔라"
+    desc: "제주의 고소함을 담은 시그니처 피넛 아인슈페너",
+    food: "부드러운 생크림 카스텔라",
   },
 
   {
@@ -97,6 +106,38 @@ const data = [
     src: "https://image.istarbucks.co.kr/upload/store/skuimg/2026/11/[9300000004969]_20261106134711628.jpg",
   },
 
+  {
+    id: 13,
+    name: "B.L.T. 샌드위치",
+    price: 3500,
+    category: "디저트",
+    src: "https://image.istarbucks.co.kr/upload/store/skuimg/2025/07/[9300000005940]_20250721095525217.jpg",
+    desc: "멀티 그레인이 들어간 곡물 식빵에 참나무로 훈연한 베이컨, 로메인, 두툼하게 썬 토마토의 클래식한 조합으로 만든 B.L.T. 샌드위치입니다",
+  },
+  {
+    id: 14,
+    name: "탕종 블루베리 베이글",
+    price: 3500,
+    category: "디저트",
+    src: "https://image.istarbucks.co.kr/upload/store/skuimg/2023/09/[9300000004823]_20230911131337469.jpg",
+    desc: "달콤한 블루베리와 탕종법으로 반죽한 후 고온에서 데치고, 짧게 구워 내 쫄깃하고 촉촉한 식감이 특징인 블루베리 베이글입니다.",
+  },
+  {
+    id: 15,
+    name: "미니 리프 파이",
+    price: 3500,
+    category: "디저트",
+    src: "https://image.istarbucks.co.kr/upload/store/skuimg/2022/02/[9300000004008]_20220218143920503.jpg",
+    desc: "나뭇잎 모양의 달콤하고 바삭한 파이입니다",
+  },
+  {
+    id: 16,
+    name: "더블 치킨 브레스트 체다 & 에그 샌드위치",
+    price: 3500,
+    category: "디저트",
+    src: "https://image.istarbucks.co.kr/upload/store/skuimg/2024/08/[9300000005349]_20240802095757260.jpg",
+    desc: "쫄깃한 잉글리시 머핀 사이 담백한 닭가슴살로 만든 치킨 브레스트 햄과 베이컨, 에그 프라이, 체다 치즈, 스윗 올리브& 칠리 마요 소스로 부드러우면서 매콤한 맛을 더한 모닝 샌드위치 입니다",
+  },
 ];
 
 export default data;

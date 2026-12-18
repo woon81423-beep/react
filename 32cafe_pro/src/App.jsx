@@ -1,6 +1,7 @@
 import { Routes, Route, Link } from "react-router-dom";
 
 import All from "./com/All";
+import Banner02 from "./com/Banner02";
 import Banner from "./com/Banner";
 
 import "./App.css";
@@ -10,11 +11,12 @@ import {
   faHouse,
   faMugHot,
   faCakeCandles,
+  faWhiskeyGlass,
 } from "@fortawesome/free-solid-svg-icons";
 import { faJava } from "@fortawesome/free-brands-svg-icons";
 //스와이퍼
 import React, { useRef } from "react";
-import { Virtual, Navigation, Pagination } from "swiper/modules";
+import { Virtual, Navigation, Pagination, Autoplay } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 
 // Import Swiper styles
@@ -58,56 +60,58 @@ function App() {
 
   return (
     <div>
-      <h1>
-        <Link
-          to="/"
-          onClick={() => {
-            setList("전체");
-            setSearch("");
-          }}
-        >
-          <img src="/img/logo.png" />
-        </Link>
-      </h1>
-      <ul className="logo">
-        <li>
+      <div className="logo_menu">
+        <h1>
           <Link
-            to="/coffee"
+            to="/"
             onClick={() => {
-              setList("커피");
+              setList("전체");
               setSearch("");
             }}
           >
-            커피
+            <img src="/img/logo.png" />
           </Link>
-        </li>
-        <li>
-          <Link
-            to="/coffee"
-            onClick={() => {
-              setList("블렌디드");
-              setSearch("");
-            }}
-          >
-            블렌디드
-          </Link>
-        </li>
+        </h1>
+        <ul className="logo">
+          <li>
+            <Link
+              to="/coffee"
+              onClick={() => {
+                setList("커피");
+                setSearch("");
+              }}
+            >
+              커피
+            </Link>
+          </li>
+          <li>
+            <Link
+              to="/coffee"
+              onClick={() => {
+                setList("블렌디드");
+                setSearch("");
+              }}
+            >
+              블렌디드
+            </Link>
+          </li>
 
-        <li>
-          <Link
-            to="/desert"
-            onClick={() => {
-              setList("디저트");
-              setSearch("");
-            }}
-          >
-            디저트
-          </Link>
-        </li>
-      </ul>
+          <li>
+            <Link
+              to="/desert"
+              onClick={() => {
+                setList("디저트");
+                setSearch("");
+              }}
+            >
+              디저트
+            </Link>
+          </li>
+        </ul>
+      </div>
 
       <h2>
-        <FontAwesomeIcon icon={faJava} /> 카페 메뉴
+       Drip & Co.
       </h2>
 
       <button
@@ -131,6 +135,16 @@ function App() {
         커피
       </button>
 
+      <button
+        onClick={() => {
+          setList("블렌디드");
+          setSearch("");
+          // console.log(list)
+        }}
+      >
+        <FontAwesomeIcon icon={faWhiskeyGlass} />
+        블렌디드
+      </button>
       <button
         onClick={() => {
           setList("디저트");
@@ -163,7 +177,7 @@ function App() {
 
       <Banner />
       <Swiper
-        modules={[Virtual, Navigation, Pagination]}
+        modules={[Virtual, Navigation, Pagination, Autoplay]}
         onSwiper={setSwiperRef}
         slidesPerView={3}
         centeredSlides={true}
@@ -173,6 +187,12 @@ function App() {
         }}
         navigation={true}
         virtual
+        autoplay={{
+          delay: 3000,
+          disableOnInteraction: false,
+          pauseOnMouseEnter: true,
+        }}
+        rewind={true}
       >
         {slides.map((slideContent, index) => (
           <SwiperSlide key={index} virtualIndex={index}>
@@ -192,6 +212,8 @@ function App() {
           마지막페이지
         </button>
       </p>
+
+      <Banner02 />
     </div>
   );
 }
