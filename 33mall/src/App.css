@@ -1,0 +1,154 @@
+* {
+  margin: 0px;
+  padding: 0px;
+  box-sizing: border-box;
+  word-break: keep-all;
+}
+ul {
+  list-style: none;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+body {
+  background-color: #fff;
+  color: #000;
+}
+/**/
+h2 {
+  margin: 20px;
+  text-align: center;
+}
+h5 {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 1.1rem;
+}
+h6 {
+  font-weight: 400;
+  margin: 20px 0px 0px;
+}
+p {
+  text-align: center;
+  margin: 0px;
+}
+.btn {
+  width: 500px;
+  margin: 20px auto;
+  display: flex;
+  /* flex-direction: column; */
+  justify-content: center;
+}
+/*banner*/
+.banner_out{
+  width:100%;
+  margin: 0px auto 50px;
+  text-align: center;
+  position: relative;
+}
+.banner_out h2{
+  position: absolute;
+  top:50%;
+  left:50%;
+  transform: translate(-50%, -50%);
+  color: #fff;
+  text-shadow: 1px 1px 6px #000;
+}
+.banner{
+  width:90%;
+  margin: 0px auto;
+  min-height: 130px;
+  max-height: 250px;
+  object-fit: cover;
+
+}
+
+.dog {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 30px;
+  justify-content: center;
+  width: 70%;
+  margin: 0px auto;
+}
+.imgBox {
+  overflow: hidden;
+}
+.dog img {
+  width: 100%;
+  transition: 0.5s;
+}
+.dog img:hover {
+  transform: scale(1.1);
+}
+
+/*디테일*/
+.detail {
+  width: 80%;
+  margin: 0px auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+.detail h3 {
+  margin: 10px 0px 30px 10px;
+}
+.detail p {
+  text-align: center;
+  font-size: 1.1rem;
+}
+.detail_img img {
+  border-radius: 20px;
+}
+.detail .desc {
+  margin-bottom: 30px;
+}
+/*배송비*/
+.shipping {
+  font-size: 0.8rem;
+  color: #747475;
+}
+
+/*할인가*/
+.price {
+  text-decoration: line-through;
+  color: red;
+  font-size: 0.8rem;
+}
+/*footer*/
+footer {
+  width: 100%;
+  margin-top: 100px;
+  background-color: rgba(255, 228, 196, 0.815);
+  padding: 20px;
+}
+footer h2 {
+  font-size: 1.4rem;
+}
+footer h2:hover {
+  color: #fff;
+  text-shadow: 1px 1px 2px #000;
+}
+footer h3 {
+  font-size: 1rem;
+}
+.footer_mid {
+  display: flex;
+  margin: 50px;
+  gap: 40px;
+  justify-content: center;
+}
+.footer_mid li:hover {
+  color: orangered;
+}
+/*모바일 반응형*/
+@media (max-width: 766px) {
+  .detail {
+    flex-direction: column;
+    text-align: center;
+  }
+  .detail_img {
+    text-align: center;
+  }
+}
