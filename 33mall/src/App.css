@@ -41,27 +41,26 @@ p {
   justify-content: center;
 }
 /*banner*/
-.banner_out{
-  width:100%;
+.banner_out {
+  width: 100%;
   margin: 0px auto 50px;
   text-align: center;
   position: relative;
 }
-.banner_out h2{
+.banner_out h2 {
   position: absolute;
-  top:50%;
-  left:50%;
+  top: 50%;
+  left: 50%;
   transform: translate(-50%, -50%);
   color: #fff;
   text-shadow: 1px 1px 6px #000;
 }
-.banner{
-  width:90%;
+.banner {
+  width: 90%;
   margin: 0px auto;
   min-height: 130px;
   max-height: 250px;
   object-fit: cover;
-
 }
 
 .dog {
@@ -89,20 +88,23 @@ p {
   margin: 0px auto;
   display: flex;
   justify-content: center;
-  gap: 10px;
+  gap: 20px;
 }
+
 .detail h3 {
-  margin: 10px 0px 30px 10px;
+  margin: 10px 0px 10px 10px;
 }
 .detail p {
-  text-align: center;
+  margin-left: 10px;
+  margin-bottom: 10px;
+  text-align: left;
   font-size: 1.1rem;
 }
 .detail_img img {
   border-radius: 20px;
 }
 .detail .desc {
-  margin-bottom: 30px;
+  margin-bottom: 20px;
 }
 /*배송비*/
 .shipping {
@@ -113,9 +115,41 @@ p {
 /*할인가*/
 .price {
   text-decoration: line-through;
-  color: red;
+  color: #747475;
   font-size: 0.8rem;
 }
+.sale {
+  color: red;
+  font-weight: 700;
+}
+/*detail right*/
+.right_info {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  padding:0px;
+}
+.right_info li {
+  display: flex;
+  border-bottom: 1px solid #a5a5a5;
+  gap:20px;
+  margin-top: 10px;
+  font-size: 0.9rem;
+}
+.benefit {
+white-space: pre-line;
+}
+.right_info li .green{
+  color:green;
+}
+/*드롭다운 버튼*/
+.choice{
+  width:50px;
+}
+.bold{
+  font-weight: 550;
+}
+
 /*footer*/
 footer {
   width: 100%;

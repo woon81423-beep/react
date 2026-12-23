@@ -24,7 +24,7 @@ function Walk({ dog }) {
         <div className="imgBox"><img src={item.img} alt={item.name}/></div>
        <h5 className="name">{item.name}</h5>
             <p className="price">{item.price}원</p>
-            <p>할인가 : {item.sale}원</p>
+            <p className="sale">할인가 : {item.sale}원</p>
             <p className="shipping"><FontAwesomeIcon icon={faCartFlatbed} /> {item.shipping}</p>
       </Link>
         ))}

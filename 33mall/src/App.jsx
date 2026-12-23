@@ -68,7 +68,7 @@ function App() {
                 setSearch("");
               }}
             >
-              의류
+            아우터
             </Nav.Link>
             <Nav.Link
               as={Link}
