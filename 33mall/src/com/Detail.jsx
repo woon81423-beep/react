@@ -55,7 +55,7 @@ function Detail() {
             </li>
           </ul>
           <div className="option">
-            <h5>옵션 필수</h5>
+            <h5>*옵션 필수</h5>
             {item.category == "옷" ? (
               <div className="choice">
                 <DropdownButton

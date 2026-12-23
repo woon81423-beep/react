@@ -85,7 +85,7 @@ p {
 /*디테일*/
 .detail {
   width: 80%;
-  margin: 0px auto;
+  margin: 50px auto;
   display: flex;
   justify-content: center;
   gap: 20px;
@@ -93,16 +93,18 @@ p {
 
 .detail h3 {
   margin: 10px 0px 10px 10px;
+  font-size: clamp(18px, 1.2vw, 22px);
 }
 .detail h5 {
   text-align: left;
   margin-top: 20px;
+  font-size: clamp(13px, 1.2vw, 17px);
 }
 .detail p {
   margin-left: 10px;
   margin-bottom: 10px;
   text-align: left;
-  font-size: 1.1rem;
+  font-size: clamp(12px, 1.2vw, 15px);
 }
 .detail_img img {
   border-radius: 20px;
@@ -156,6 +158,11 @@ p {
 .bold {
   font-weight: 550;
 }
+#dropdown-basic-button {
+  width: 160px;
+  align-items: center;
+  font-size: clamp(14px, 1.2vw, 15px);
+}
 
 /*footer*/
 footer {
@@ -163,6 +170,10 @@ footer {
   margin-top: 100px;
   background-color: rgba(255, 228, 196, 0.815);
   padding: 20px;
+}
+footer .inner {
+  display: flex;
+  justify-content: center;
 }
 footer h2 {
   font-size: 1.4rem;
@@ -172,16 +183,20 @@ footer h2:hover {
   text-shadow: 1px 1px 2px #000;
 }
 footer h3 {
-  font-size: 1rem;
+  font-size: clamp(14px, 1.2vw, 15px);
 }
 .footer_mid {
   display: flex;
-  margin: 50px;
+  margin: 30px 50px;
   gap: 40px;
   justify-content: center;
 }
 .footer_mid li:hover {
   color: orangered;
+}
+.footer p,
+.footer li {
+  font-size: clamp(10px, 1.2vw, 12px);
 }
 /*모바일 반응형*/
 @media (max-width: 766px) {
@@ -191,5 +206,9 @@ footer h3 {
   }
   .detail_img {
     text-align: center;
+  }
+
+  footer .inner {
+    flex-direction: column;
   }
 }
