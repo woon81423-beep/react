@@ -23,48 +23,10 @@ function Detail() {
         </div>
         <div className="right">
           <div>
-            <h3>
-              {item.name}
-              <span>({item.category})</span>
-            </h3>{" "}
-            <p className="desc">{item.desc}</p>
+            <h3>{item.name}</h3> <p className="desc">{item.desc}</p>
             <p className="price">판매가 : {item.price}원</p>
             <p className="sale">할인가 : {item.sale}원</p>
           </div>
-          <h5>옵션 필수</h5>
-          {item.category == "옷" ? (
-            <div className="choice">
-              <DropdownButton id="dropdown-basic-button" title="색상선택">
-                <Dropdown.Item href="#/action-1">Yellow</Dropdown.Item>
-                <Dropdown.Item href="#/action-2">Green</Dropdown.Item>
-                <Dropdown.Item href="#/action-3">Black</Dropdown.Item>
-              </DropdownButton>
-            </div>
-          ) : item.category == "산책" ? (
-            <div className="choice">
-              <DropdownButton id="dropdown-basic-button" title="길이선택">
-                <Dropdown.Item href="#/action-1">10cm</Dropdown.Item>
-                <Dropdown.Item href="#/action-2">20cm</Dropdown.Item>
-                <Dropdown.Item href="#/action-3">30cm</Dropdown.Item>
-              </DropdownButton>
-            </div>
-          ) : item.category == "리빙" ? (
-            <div className="choice">
-              <DropdownButton id="dropdown-basic-button" title="모양선택">
-                <Dropdown.Item href="#/action-1">세모</Dropdown.Item>
-                <Dropdown.Item href="#/action-2">네모</Dropdown.Item>
-                <Dropdown.Item href="#/action-3">동그라미</Dropdown.Item>
-              </DropdownButton>
-            </div>
-          ) : (
-            <div className="choice">
-              <DropdownButton id="dropdown-basic-button" title="아무거나선택">
-                <Dropdown.Item href="#/action-1">히히</Dropdown.Item>
-                <Dropdown.Item href="#/action-2">헤헤</Dropdown.Item>
-                <Dropdown.Item href="#/action-3">힝</Dropdown.Item>
-              </DropdownButton>
-            </div>
-          )}
 
           <ul className="right_info">
             <li>
@@ -92,6 +54,46 @@ function Detail() {
               </p>
             </li>
           </ul>
+          <div className="option">
+            <h5>옵션 필수</h5>
+            {item.category == "옷" ? (
+              <div className="choice">
+                <DropdownButton
+                  id="dropdown-basic-button"
+                  title="색상선택"
+                  style={{ width: "200px" }}
+                >
+                  <Dropdown.Item href="#/action-1">Yellow</Dropdown.Item>
+                  <Dropdown.Item href="#/action-2">Green</Dropdown.Item>
+                  <Dropdown.Item href="#/action-3">Black</Dropdown.Item>
+                </DropdownButton>
+              </div>
+            ) : item.category == "산책" ? (
+              <div className="choice">
+                <DropdownButton id="dropdown-basic-button" title="길이선택">
+                  <Dropdown.Item href="#/action-1">10cm</Dropdown.Item>
+                  <Dropdown.Item href="#/action-2">20cm</Dropdown.Item>
+                  <Dropdown.Item href="#/action-3">30cm</Dropdown.Item>
+                </DropdownButton>
+              </div>
+            ) : item.category == "리빙" ? (
+              <div className="choice">
+                <DropdownButton id="dropdown-basic-button" title="사이즈 선택">
+                  <Dropdown.Item href="#/action-1">S</Dropdown.Item>
+                  <Dropdown.Item href="#/action-2">M</Dropdown.Item>
+                  <Dropdown.Item href="#/action-3">L</Dropdown.Item>
+                </DropdownButton>
+              </div>
+            ) : (
+              <div className="choice">
+                <DropdownButton id="dropdown-basic-button" title="아무거나선택">
+                  <Dropdown.Item href="#/action-1">히히</Dropdown.Item>
+                  <Dropdown.Item href="#/action-2">헤헤</Dropdown.Item>
+                  <Dropdown.Item href="#/action-3">힝</Dropdown.Item>
+                </DropdownButton>
+              </div>
+            )}
+          </div>
         </div>
       </div>
     </div>

@@ -25,6 +25,8 @@ function App() {
   const [search, setSearch] = useState("");
   const [list, setList] = useState("전체");
 
+  
+
   let items = [];
   if (list == "전체") {
     items = data;
@@ -68,7 +70,7 @@ function App() {
                 setSearch("");
               }}
             >
-            아우터
+              아우터
             </Nav.Link>
             <Nav.Link
               as={Link}
@@ -101,60 +103,8 @@ function App() {
           }}
           placeholder="용품을 검색하세요"
         ></input>
+        
       </Navbar>
-      <ProductAll />
-
-      <ToggleButtonGroup
-        className="btn"
-        type="radio"
-        name="options"
-        defaultValue={1}
-      >
-        <ToggleButton
-          variant="light"
-          id="tbg-radio-1"
-          value={1}
-          onClick={() => {
-            showList("전체");
-            setSearch("");
-          }}
-        >
-          전체상품
-        </ToggleButton>
-        <ToggleButton
-          variant="light"
-          id="tbg-radio-2"
-          value={2}
-          onClick={() => {
-            showList("옷");
-            setSearch("");
-          }}
-        >
-          아우터
-        </ToggleButton>
-        <ToggleButton
-          variant="light"
-          id="tbg-radio-3"
-          value={3}
-          onClick={() => {
-            showList("산책");
-            setSearch("");
-          }}
-        >
-          산책용품
-        </ToggleButton>
-        <ToggleButton
-          variant="light"
-          id="tbg-radio-4"
-          value={4}
-          onClick={() => {
-            showList("리빙");
-            setSearch("");
-          }}
-        >
-          리빙용품
-        </ToggleButton>
-      </ToggleButtonGroup>
 
       <Routes>
         <Route path="/" element={<All dog={dog} />}></Route>
