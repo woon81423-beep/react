@@ -5,7 +5,7 @@
   box-sizing: border-box;
 }
 body {
-  background-image: url("https://www.urbanbrush.net/web/wp-content/uploads/edd/2021/11/urbanbrush-20211124212653430270.jpg");
+  background-image: url("/bg.jpg");
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
@@ -141,8 +141,18 @@ a {
   padding: 20px;
   border-bottom: 1px solid #ddd;
   background: #fff;
+  flex-wrap: wrap; height: auto; 
 }
-
+.list .content {
+  width: 100%;     
+  text-align: left;
+  white-space: pre-wrap;
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+}
+.list h3{
+  font-size: 1rem;
+}
 .list > div {
   flex: 1;
 }

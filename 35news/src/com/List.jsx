@@ -27,20 +27,26 @@ export default function List() {
     // console.log(id);
     await deleteDoc(doc(db, "posts", id));
   };
+  //내용보기
+  const [openId, setOpenId] = useState(null);
+  //
   return (
     <>
-      <h2>게시판 글 읽기</h2>
-      {posts.map((post) => {
-        // console.log(post);
-        return (
-          <div className="list">
-            <h3>{post.title}</h3>
-            <h3>{post.content}</h3>
-            <p>{post.createdAt?.toDate().toLocaleString("ko-KR")}</p>
-            <button onClick={() => del(post.id)}>삭제</button>
-          </div>
-        );
-      })}
+      <h2>게시판</h2>
+      {posts.map((post) => (
+        <div className="list" key={post.id}>
+          <h3
+            onClick={() => setOpenId(openId === post.id ? null : post.id)}
+            style={{ cursor: "pointer" }}
+          >
+            {post.title}
+          </h3>
+          <p>{post.createdAt?.toDate().toLocaleString("ko-KR")}</p>
+          <button onClick={() => del(post.id)}>삭제</button>
+
+          {openId === post.id && <p className="content">{post.content}</p>}
+        </div>
+      ))}
     </>
   );
 }
