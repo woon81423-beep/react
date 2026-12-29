@@ -18,19 +18,15 @@ function News() {
       console.log("API 오류:", response.status, data.errors);
     }
   };
+  //news.js경로를 거쳐서 오는 api
+  const getNews = async (category) => {
+    const url = `/api/news?category=${category}`;
 
-  const getNews = (category) => {
-    fetchNews(
-      `https://gnews.io/api/v4/top-headlines?category=${category}&lang=ko&apikey=${API_KEY}`,
-    );
-  };
+    const res = await fetch(url);
 
-  const searchNews = () => {
-    if (!search.trim()) return; // 빈칸이면 요청 안 함
+    const data = await res.json();
 
-    fetchNews(
-      `https://gnews.io/api/v4/search?q=${encodeURIComponent(search)}&lang=ko&apikey=${API_KEY}`,
-    );
+    setNews(data.articles);
   };
 
   useEffect(() => {
