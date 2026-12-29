@@ -5,9 +5,7 @@ import "../App.css";
 function News() {
   const API_KEY = import.meta.env.VITE_APIKEY;
   const [newsList, setNewsList] = useState([]);
-  const [search, setSearch] = useState("");
 
-  // 카테고리와 검색이 같이 쓰는 요청 함수
   const fetchNews = async (url) => {
     const response = await fetch(url);
     const data = await response.json();
@@ -18,15 +16,14 @@ function News() {
       console.log("API 오류:", response.status, data.errors);
     }
   };
-  //news.js경로를 거쳐서 오는 api
-  const getNews = async (category) => {
-    const url = `/api/news?category=${category}`;
 
-    const res = await fetch(url);
+  const getNews = (category) => {
+    // 내 컴퓨터에서는 직접 요청, 배포한 곳에서는 api/news.js 경유
+    const url = import.meta.env.DEV
+      ? `https://gnews.io/api/v4/top-headlines?category=${category}&lang=ko&apikey=${API_KEY}`
+      : `/api/news?category=${category}`;
 
-    const data = await res.json();
-
-    setNews(data.articles);
+    fetchNews(url);
   };
 
   useEffect(() => {
