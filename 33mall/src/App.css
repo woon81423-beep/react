@@ -20,10 +20,14 @@ h2 {
   margin: 20px;
   text-align: center;
 }
+h3 {
+  text-align: center;
+  margin: 100px auto 20px;
+}
 h5 {
   text-align: center;
   margin-top: 10px;
-  font-size: 1.1rem;
+  font-size: 1rem;
 }
 h6 {
   font-weight: 400;
@@ -43,7 +47,7 @@ p {
 /*banner*/
 .banner_out {
   width: 100%;
-  margin: 30px auto 50px;
+  margin: 100px auto;
   text-align: center;
   position: relative;
 }
@@ -112,8 +116,15 @@ p {
 .detail .desc {
   margin-bottom: 20px;
 }
+.detail .choice {
+  display: flex;
+  gap: 20px;
+}
 .option {
   margin-left: 10px;
+}
+.choice {
+  margin-bottom: 30px;
 }
 /*배송비*/
 .shipping {
@@ -151,7 +162,7 @@ p {
 .right_info li .green {
   color: green;
 }
-/*드롭다운 버튼*/
+/*디테일 드롭다운 버튼*/
 .choice {
   width: 50px;
 }
@@ -163,7 +174,82 @@ p {
   align-items: center;
   font-size: clamp(14px, 1.2vw, 15px);
 }
+.choice03 {
+  display: flex;
+  justify-content: right;
+}
+.btn03 {
+  width: 160px;
+  align-items: center;
+  font-size: clamp(14px, 1.2vw, 15px);
+}
+/*디테일 수량버튼+총가격*/
+.total {
+  border: 1px solid #ccc;
+  border-radius: 20px;
+  overflow: hidden;
+  display: none;
+}
 
+.total.on {
+  display: block;
+}
+.total_top {
+  border-bottom: 1px solid #ccc;
+  padding: 20px 40px 20px 20px;
+}
+.total_bottom {
+  padding: 20px 30px 20px 30px;
+  /* margin: 0px 10px; */
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  background: #cccccc5e;
+}
+.red {
+  color: red;
+  font-size: 1rem;
+}
+.detail .select {
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.qty button {
+  border-radius: 10%;
+  margin: 0px 10px;
+  width: 25px;
+  height: 25px;
+  border: 1px solid #747475;
+  align-items: center;
+}
+
+.close {
+  border: none;
+  background-color: transparent;
+  font-size: 1rem;
+}
+.qty {
+  margin: 0px 10px;
+  display: flex;
+  width: 100%;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/*베스트 버튼*/
+
+.best .btn {
+  border: none;
+}
+.best .btn .btn.active {
+  background: #222;
+  color: #fff;
+  border: none;
+  box-shadow: none;
+}
 /*footer*/
 footer {
   width: 100%;
@@ -187,7 +273,7 @@ footer h3 {
 }
 .footer_mid {
   display: flex;
-  margin: 30px 50px;
+  margin: 20px 50px;
   gap: 40px;
   justify-content: center;
 }
@@ -211,4 +297,189 @@ footer h3 {
   footer .inner {
     flex-direction: column;
   }
+}
+/*board*/
+.board {
+padding-bottom: 50px;
+  margin: 0px auto 50px;
+  width:80%;
+  border-bottom: 1px solid #ccc;
+}
+.board button {
+  width: 150px;
+}
+/*list*/
+.list {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  border-bottom: 1px solid #ddd;
+  background: #fff;
+  flex-wrap: wrap; height: auto; 
+}
+.list .content {
+  width: 100%;     
+  text-align: left;
+  white-space: pre-wrap;
+  border-top: 1px solid #ddd;
+  padding-top: 12px;
+}
+.list h3{
+  font-size: 1rem;
+}
+.list > div {
+  flex: 1;
+}
+
+.list_txt h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  color: #222;
+}
+
+.list_txt p {
+  font-size: 16px;
+  color: #111;
+  margin-bottom: 10px;
+  line-height: 2;
+}
+
+.list .list_day {
+  font-size: 10px;
+  color: #999;
+  margin: 0;
+}
+
+.list button {
+  border: 1px solid #ddd;
+  background: #fff;
+  color: #777;
+  padding: 10px 20px;
+  font-size: 10px;
+  border-radius: 0;
+  cursor: pointer;
+  margin-left: 20px;
+  transition: 0.2s;
+}
+
+.list button:hover {
+  background: #333;
+  color: #fff;
+  border-color: #333;
+}
+/*챗봇*/
+.btn02 {
+  border-radius: 50%;
+  background-color: rgb(243, 169, 72);
+  width: 100px;
+  height: 100px;
+  border: 1px solid #ccc;
+  font-size: 1.5rem;
+  color: #fff;
+  text-shadow: 1px 1px 2px #000;
+  transition: 0.3s;
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  cursor: pointer;
+  /* margin:0px auto; */
+}
+.btn02:hover {
+  box-shadow: 1px 1px 3px #000;
+  background-color: rgb(252, 110, 28);
+}
+/*챗봇*/
+.chatbot {
+  padding: 10px 10px 0px;
+}
+.chatbot h3 {
+  margin: 10px auto 10px;
+  font-size: 1.3rem;
+}
+.chatbot p {
+  margin: 0px auto 10px;
+  font-size: 0.8rem;
+  color: #999;
+}
+.chatbot button {
+  background-color: rgb(56, 117, 247);
+  color: #fff;
+  padding:2px 10px;
+  border-radius: 5px;
+}
+.chatbot button:hover{
+  background-color: rgb(13, 84, 238);
+}
+.chat-input {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 10px;
+  gap:5px;
+}
+.chat-box {
+  width: 100%;
+  height: 350px;
+  padding: 20px;
+  margin: 0px auto;
+  background-color: #e2e3e4;
+  border-radius: 10px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* 챗봇 답변 */
+.bot-msg {
+  align-self: flex-start;
+  max-width: 80%;
+  padding: 12px 15px;
+  background-color: #fff;
+  color: #333;
+  border-radius: 15px 15px 15px 0;
+  font-size: 14px;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+
+/* 사용자 질문 */
+.user-msg {
+  align-self: flex-end;
+  max-width: 80%;
+  padding: 12px 15px;
+  background-color: #292a2c;
+  color: #fff;
+  border-radius: 15px 15px 0 15px;
+  font-size: 14px;
+  line-height: 1.6;
+  word-break: keep-all;
+}
+/*챗봇팝업*/
+.chat-window {
+  position: fixed;
+  right: 20px;
+  bottom: 80px;
+  width: 340px;
+  max-width: calc(100vw - 40px);
+  height: 480px;
+  max-height: calc(100vh - 100px);
+  overflow-y: auto;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.2);
+  z-index: 1000;
+}
+
+.chat-button {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 30px;
+  background: #fee500;
+  z-index: 1000;
 }

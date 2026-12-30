@@ -1,5 +1,7 @@
 import Menu from "./Menu";
+import Best from "./Best";
 import "../App.css";
+import { useState } from "react";
 
 // Import Swiper React components
 import { Swiper, SwiperSlide } from "swiper/react";
@@ -18,6 +20,9 @@ import visual01 from "../img/visual01.png";
 import visual02 from "../img/visual02.png";
 import visual03 from "../img/visual03.png";
 import visual04 from "../img/visual04.png";
+import ba from "../img/ba.png";
+import ba01 from "../img/ba01.png";
+import ba02 from "../img/ba02.png";
 
 //이미지
 import banner00 from "../img/banner00.png";
@@ -30,6 +35,17 @@ function All({ dog }) {
     progressCircle.current.style.setProperty("--progress", 1 - progress);
     progressContent.current.textContent = `${Math.ceil(time / 1000)}s`;
   };
+  //배너
+  const banner = [ba, ba01, ba02];
+  // console.log(banner.length); //배너 수량
+  // console.log(Math.floor(Math.random())); //랜덤수 생성
+  // console.log(banner[1]); //배너 배열의 첫번쨰
+
+  const total = banner.length;
+  const random = Math.floor(Math.random() * total);
+  // console.log(random);
+
+  const [randomBanner] = useState(banner[random]);
 
   return (
     <section>
@@ -49,6 +65,7 @@ function All({ dog }) {
         className="mySwiper"
       >
         <SwiperSlide>
+          
           <div className="slidetxt">
             <h2>우리 집의 가장 행복한 공간, 반려견 라이프스타일 컬렉션</h2>
             <h6>쿠션·하네스·노즈워크까지 하루를 채우는 필수 아이템</h6>
@@ -90,10 +107,11 @@ function All({ dog }) {
           <span ref={progressContent}></span>
         </div>
       </Swiper>
+      <Best />
       <div className="banner_out">
-              <img className="banner" src={banner00}></img>
-              <h2>전체상품</h2>
-            </div>
+        <img className="banner" src={randomBanner}></img>
+        <h2>전체상품</h2>
+      </div>
       <ul className="dog">
         {dog.map((item) => (
           <Menu item={item} key={item.id} />

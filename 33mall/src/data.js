@@ -1,5 +1,15 @@
 const data = [
   {
+    id: 1,
+    name: "멍더웨어 딸기봉봉 양면 양털조끼",
+    price: 32000,
+    sale: 28500,
+    category: "옷",
+    img: "https://godomall-storage.cdn-nhncommerce.com/a821c735e2b8cdac3e23257ac7455ca6/goods/1000005749/image/main/1000005749_main_021.jpg",
+    desc: "상큼한 딸기 무늬가 귀여운 양면 양털 조끼",
+    shipping: "3000원",
+  },
+  {
     id: 2,
     name: "멍더웨어 덤블 누빔 양면 패딩 베스트",
     price: 64000,

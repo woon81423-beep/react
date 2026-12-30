@@ -2,10 +2,13 @@ import data from "../data";
 import info from "../info";
 import "../App.css";
 import { useParams } from "react-router-dom";
+import { useState } from "react";
 /*부트스트랩*/
 import ButtonGroup from "react-bootstrap/ButtonGroup";
 import Dropdown from "react-bootstrap/Dropdown";
 import DropdownButton from "react-bootstrap/DropdownButton";
+import Button from "react-bootstrap/Button";
+import CloseButton from "react-bootstrap/CloseButton";
 
 function Detail() {
   const { id } = useParams();
@@ -14,6 +17,14 @@ function Detail() {
     // console.log(pro)
     return pro.id == id;
   });
+
+  const [dis, setDis] = useState(false);
+  const [color, setColor] = useState("색선택");
+  const [size, setSize] = useState("사이즈선택");
+  const [cm, setCm] = useState("길이선택");
+  const [qty, setQty] = useState(1); //선택한 수량
+  const sale = item.sale; //아이템 가격
+  const total = sale * qty; //총 가격 = 가격 * 수량
 
   return (
     <div>
@@ -61,38 +72,147 @@ function Detail() {
                 <DropdownButton
                   id="dropdown-basic-button"
                   title="색상선택"
-                  style={{ width: "200px" }}
+                  onSelect={(value) => {
+                    setColor(value);
+                    setDis(true);
+                    setQty(1);
+                  }}
                 >
-                  <Dropdown.Item href="#/action-1">Yellow</Dropdown.Item>
-                  <Dropdown.Item href="#/action-2">Green</Dropdown.Item>
-                  <Dropdown.Item href="#/action-3">Black</Dropdown.Item>
+                  <Dropdown.Item eventKey="Yellow">Yellow</Dropdown.Item>
+                  <Dropdown.Item eventKey="Green">Green</Dropdown.Item>
+                  <Dropdown.Item eventKey="Black">Black</Dropdown.Item>
+                </DropdownButton>
+
+                <DropdownButton
+                  id="dropdown-basic-button"
+                  title="사이즈 선택"
+                  onSelect={(value) => {
+                    setSize(value);
+                    setDis(true);
+                    setQty(1);
+                  }}
+                >
+                  <Dropdown.Item eventKey="S">S</Dropdown.Item>
+                  <Dropdown.Item eventKey="M">M</Dropdown.Item>
+                  <Dropdown.Item eventKey="L">L</Dropdown.Item>
                 </DropdownButton>
               </div>
             ) : item.category == "산책" ? (
               <div className="choice">
-                <DropdownButton id="dropdown-basic-button" title="길이선택">
-                  <Dropdown.Item href="#/action-1">10cm</Dropdown.Item>
-                  <Dropdown.Item href="#/action-2">20cm</Dropdown.Item>
-                  <Dropdown.Item href="#/action-3">30cm</Dropdown.Item>
+                <DropdownButton
+                  id="dropdown-basic-button"
+                  title="색상선택"
+                  onSelect={(value) => {
+                    setColor(value);
+                    setDis(true);
+                    setQty(1);
+                  }}
+                >
+                  <Dropdown.Item eventKey="Yellow1">Yellow</Dropdown.Item>
+                  <Dropdown.Item eventKey="Green">Green</Dropdown.Item>
+                  <Dropdown.Item eventKey="Black">Black</Dropdown.Item>
                 </DropdownButton>
-              </div>
-            ) : item.category == "리빙" ? (
-              <div className="choice">
-                <DropdownButton id="dropdown-basic-button" title="사이즈 선택">
-                  <Dropdown.Item href="#/action-1">S</Dropdown.Item>
-                  <Dropdown.Item href="#/action-2">M</Dropdown.Item>
-                  <Dropdown.Item href="#/action-3">L</Dropdown.Item>
+
+                <DropdownButton
+                  id="dropdown-basic-button"
+                  title="길이선택"
+                  onSelect={(value) => {
+                    setCm(value);
+                    setDis(true);
+                    setQty(1);
+                  }}
+                >
+                  <Dropdown.Item eventKey="10cm">10cm</Dropdown.Item>
+                  <Dropdown.Item eventKey="20cm">20cm</Dropdown.Item>
+                  <Dropdown.Item eventKey="30cm">30cm</Dropdown.Item>
                 </DropdownButton>
               </div>
             ) : (
               <div className="choice">
-                <DropdownButton id="dropdown-basic-button" title="아무거나선택">
-                  <Dropdown.Item href="#/action-1">히히</Dropdown.Item>
-                  <Dropdown.Item href="#/action-2">헤헤</Dropdown.Item>
-                  <Dropdown.Item href="#/action-3">힝</Dropdown.Item>
+                <DropdownButton
+                  id="dropdown-basic-button"
+                  title="색상선택"
+                  onSelect={(value) => {
+                    setColor(value);
+                    setDis(true);
+                    setQty(1);
+                  }}
+                >
+                  <Dropdown.Item eventKey="레드">레드</Dropdown.Item>
+                  <Dropdown.Item eventKey="블루">블루</Dropdown.Item>
+                  <Dropdown.Item eventKey="화이트">화이트</Dropdown.Item>
+                </DropdownButton>
+
+                <DropdownButton
+                  id="dropdown-basic-button"
+                  title="사이즈 선택"
+                  onSelect={(value) => {
+                    setSize(value);
+                    setDis(true);
+                    setQty(1);
+                  }}
+                >
+                  <Dropdown.Item eventKey="S">S</Dropdown.Item>
+                  <Dropdown.Item eventKey="M">M</Dropdown.Item>
+                  <Dropdown.Item eventKey="L">L</Dropdown.Item>
                 </DropdownButton>
               </div>
             )}
+            <div className={dis ? "total on" : "total"}>
+              <div className="total_top">
+                <div className="select">
+                  {item.category == "옷" ? (
+                    <p>
+                      {color} / {size}
+                    </p>
+                  ) : item.category == "산책" ? (
+                    <p>
+                      {color} / {cm}
+                    </p>
+                  ) : (
+                    <p>
+                      {color} / {size}
+                    </p>
+                  )}
+                  <button
+                    className="close"
+                    onClick={() => {
+                      setColor("색상선택");
+                      setCm("길이선택");
+                      setSize("사이즈 선택");
+                      setQty(1);
+                      setDis(false);
+                    }}
+                  >
+                    X
+                  </button>
+                </div>
+                <div className="qty">
+                  <div>
+                    <button
+                      variant="dark"
+                      onClick={() => {
+                        // setQty(qty - 1);
+                        setQty(Math.max(1, qty - 1));
+                      }}
+                    >
+                      -
+                    </button>
+                    <span>{qty}</span>
+                    <button onClick={() => setQty(qty + 1)}>+</button>
+                  </div>
+                  <strong>{total.toLocaleString()}</strong>
+                </div>
+              </div>
+
+              <div className="total_bottom">
+                <span>총 {qty}개</span>
+
+                <strong className="red">
+                  총 금액 {total.toLocaleString()}원
+                </strong>
+              </div>
+            </div>
           </div>
         </div>
       </div>
